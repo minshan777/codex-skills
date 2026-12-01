@@ -1,0 +1,4 @@
+interface:
+  display_name: "自动化测试脚本"
+  short_description: "把功能用例按 QA-Automation 规则写成 Playwright 脚本，按约定环境执行并分析失败"
+  default_prompt: "使用 $qa-automation-script-writer，把我发的功能用例按本地 QA-Automation 的规则写成自动化测试脚本，并做类型检查；等我说“执行脚本”再运行。"

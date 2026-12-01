@@ -10,6 +10,7 @@
 | [qa-smoke-cases](qa-smoke-cases/) | 编写中文冒烟用例 Excel | 输出冒烟用例 |
 | [qa-test-cases](qa-test-cases/) | 编写或调整中文功能测试用例 Excel | 编写测试用例 |
 | [qa-test-assets](qa-test-assets/) | 生成图片、视频、音频等测试输入并打包 | 生成测试资源 |
+| [qa-automation-script-writer](qa-automation-script-writer/) | 把功能用例写成 QA-Automation 的 Playwright 脚本，按约定环境执行并分析失败 | 帮我写自动化测试脚本 |
 
 ## 安装与使用
 
@@ -19,4 +20,6 @@
 
 `qa-pr-test-prep` 需要同时安装 `qa-smoke-cases`；生成 Excel 需要环境提供 Spreadsheets 技能。生成具体视觉图片时，`qa-test-assets` 使用环境提供的 imagegen 技能及工具。
 
-这些技能用于报告编写、Bug 提交、测试准备和素材生成，不自动执行产品测试。
+`qa-automation-script-writer` 需要本地已有可运行的 QA-Automation 项目，`SKILL.md` 里的项目路径按自己的环境修改。
+
+这些技能用于报告编写、Bug 提交、测试准备、素材生成和自动化脚本编写。只有 `qa-automation-script-writer` 会运行测试，而且要等明确说“执行脚本”才运行；其他技能不执行产品测试。
